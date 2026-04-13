@@ -1,0 +1,11 @@
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\bin\Debug\220601041_nesneodev.exe.config
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\bin\Debug\220601041_nesneodev.exe
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\bin\Debug\220601041_nesneodev.pdb
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.csproj.AssemblyReference.cache
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\_220601041_nesneodev.Form1.resources
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\_220601041_nesneodev.Properties.Resources.resources
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.csproj.GenerateResource.cache
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.csproj.CoreCompileInputs.cache
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.exe
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.pdb
+C:\Users\emrwg\source\repos\220601041_nesneodev\220601041_nesneodev\obj\Debug\220601041_nesneodev.exe.config
